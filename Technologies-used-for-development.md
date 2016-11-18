@@ -1,7 +1,16 @@
-1. jdk8
-2. apache-ant
-3. Css Parser 0.9.18
-4. Mozilla Rhino 1.7.7
-5. Sac 1.3.1
-6. XML Pull Parser3 1.1.3.4
-7. IzPack 4.3.4
+1.  [JDK8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+2.  [Apache Ant](http://ant.apache.org/)
+3.  [Css Parser](https://sourceforge.net/projects/cssparser)
+4.  [Css Selectors](https://github.com/chrsan/css-selectors)
+5.  [Mozilla Rhino](https://github.com/mozilla/rhino)
+6.  [SAC: The Simple API for CSS](https://www.w3.org/Style/CSS/SAC/)
+7.  [Xlan](https://xml.apache.org/xalan-j/)
+8.  [Izpack](izpack.org)
+9.  [Log4j2](http://logging.apache.org/log4j/2.x/)
+10. [Jtattoo](http://www.jtattoo.net/index.html)
+11. [PDFrenderer](https://github.com/katjas/PDFrenderer)
+12. [jRegistryKey](http://sourceforge.net/projects/jregistrykey/)
+13. [Java implementation of the W3C's XmlHttpRequest API.](https://github.com/sabren/java-XmlHttpReques)
+14. [Http Request](https://github.com/kevinsawicki/http-request)
+15. [Batik](https://xmlgraphics.apache.org/batik/])
+16.[JDatePicker](https://github.com/JDatePicker/JDatePicker)
