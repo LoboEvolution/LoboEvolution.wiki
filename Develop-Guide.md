@@ -11,10 +11,10 @@
 	 - XAMJ_Build
 	 - parser
 4. Dependencies
-	 - HTML_Renderer depends from Common 
-	 - parser depends from libraries batik, jdatapicker and xalan (you can find lib in XAMJ_Build/ext)
-	 - izPack_RegistryPanel depends from libraries compiler and jRegestry (you can find lib in XAMJ_Build)
-	 - Platform_Core depends from Common and Platform_Public_API
+	 - HTML_Renderer depends from Common and parser and libraries batik, jdatapicker, xalan and log4j
+	 - parser depends from libraries log4j
+	 - izPack_RegistryPanel depends from libraries compiler and jRegestry
+	 - Platform_Core depends from Common and Platform_Public_API and jTattoo
 	 - Platform_Public_API depends from Common
-	 - Primary_Extension depends from Common, HTML_Renderer, Platform_Core, Platform_Public_API projects and PDFRender library(you can find lib in XAMJ_Build/ext)
+	 - Primary_Extension depends from Common, HTML_Renderer, Platform_Core, Platform_Public_API projects and PDFRender library
 	 - Testing depends from all projects
