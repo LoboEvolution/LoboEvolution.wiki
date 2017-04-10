@@ -11,23 +11,38 @@
 **Basic Usage**
 The recommended way to use the Cobra HTML parser is via the DocumentBuilderImpl class, roughly as follows:
 
-`import org.lobobrowser.html.parser.*;`<br/>
-`import org.lobobrowser.html.test.*;`<br/>
-`import org.lobobrowser.html.*;`<br/>
-`import org.w3c.dom.*;`<br/>
-`UserAgentContext context = new SimpleUserAgentContext();`<br/>
-`DocumentBuilderImpl dbi = new DocumentBuilderImpl(context);`<br/>
-`Document document = dbi.parse(new InputSourceImpl(inputStream, documentURI, charset));`<br/>
+`import org.lobobrowser.html.parser.*;
+
+import org.lobobrowser.html.test.*;
+
+import org.lobobrowser.html.*;
+
+import org.w3c.dom.*;
+
+UserAgentContext context = new SimpleUserAgentContext();
+
+DocumentBuilderImpl dbi = new DocumentBuilderImpl(context);
+
+Document document = dbi.parse(new InputSourceImpl(inputStream, documentURI, charset));`
 
 The HtmlParser class can be used directly as well. In particular, it can be used to parse an HTML document into a third-party DOM implementation, or to parse HTML below a particular DOM node (which is how the innerHTML property is implemented).
 
-`import org.lobobrowser.html.parser.*;`<br/>
-`import org.lobobrowser.html.test.*;`<br/>
-`import org.lobobrowser.html.*;`<br/>
-`import org.w3c.dom.*;`<br/>
-`import org.w3c.dom.html2.*;`<br/>
-`UserAgentContext context = new SimpleUserAgentContext();`<br/>
-`DocumentBuilderImpl dbi = new DocumentBuilderImpl(context);`<br/>
-`HTMLDocument document = (HTMLDocument) dbi.createDocument(inputSource);`<br/>
-`HtmlParser parser = new HtmlParser(context, document);`<br/>
-`parser.parse(myReader, someParentNode);`<br/>
+`import org.lobobrowser.html.parser.*;
+
+import org.lobobrowser.html.test.*;
+
+import org.lobobrowser.html.*
+
+import org.w3c.dom.*;
+
+import org.w3c.dom.html2.*;
+
+UserAgentContext context = new SimpleUserAgentContext();
+
+DocumentBuilderImpl dbi = new DocumentBuilderImpl(context);
+
+HTMLDocument document = (HTMLDocument) dbi.createDocument(inputSource);
+
+HtmlParser parser = new HtmlParser(context, document);
+
+parser.parse(myReader, someParentNode);
