@@ -8,7 +8,7 @@
 	 - Platform_Public_API
 	 - Primary_Extension
 	 - Testing
-	 - XAMJ_Build
+	 - LoboEvolution_Build
 	 - parser
 4. Dependencies
 	 - HTML_Renderer depends from Common and parser
