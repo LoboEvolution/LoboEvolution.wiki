@@ -1,5 +1,5 @@
 1. Create a new Eclipse workspace.
-2. Dowload code from https://github.com/oswetto/Loboevolution
+2. git clone this repo.
 3. Modules required are the following:
 	 - Common
 	 - HTML_Renderer
