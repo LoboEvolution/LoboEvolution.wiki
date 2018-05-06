@@ -6,7 +6,8 @@ import org.w3c.dom.*;
 
 UserAgentContext context = new SimpleUserAgentContext();
 DocumentBuilderImpl dbi = new DocumentBuilderImpl(context);
-Document document = dbi.parse(new InputSourceImpl(inputStream, documentURI, charset));
+InputSourceImpl input = new InputSourceImpl(inputStream, documentURI, charset);
+Document document = dbi.parse(input);
 ```
 
 The HtmlParser class can be used directly as well. In particular, it can be used to parse an HTML document into a third-party DOM implementation, or to parse HTML below a particular DOM node (which is how the innerHTML property is implemented).
