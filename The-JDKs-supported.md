@@ -25,5 +25,3 @@ Zulu is a branded version of OpenJDK with paid commercial support. In addition, 
 ### Amazon Corretto
 
 Among all, it is the newest option. Corretto is a no-cost build of OpenJDK with long-term support passing through the TCK. It is under the standard GPL + CE license of all versions of OpenJDK. Amazon will add its own patches and run Corretto on AWS, so it will be heavily used (it has already been placed on some products). Support for Java 8 will be at least until June 2023.
-
-[The JDKs: Which One to Use? ](https://dzone.com/articles/java-and-the-jdks-which-one-to-use)
