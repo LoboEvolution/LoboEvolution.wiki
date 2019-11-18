@@ -71,26 +71,4 @@ CodeClimate is a well-developed and very stable solution with a great number of 
 1. no detailed description of the issue, only a header with source code,
 1. no issue searching/filtering, just a paginated list with all of them
 
-### **Scrutinizer**
-
-Scrutinizer doesn’t stack up well against other solutions. Actually, it seems to lack basic attributes that are necessary in code review. Analysing the code using different a Ruby version than defined in the repo is actually what disqualifies it. It shows `tests failed` even when the tests passed on CircleCI and locally. You can not reliably test the repository if you’re using a Ruby version other than the ones available through the dashboard. It shows lots of issues and errors with “parser could not interpret the code” message. Really strange for a tool that you’re supposed to pay for.
-
-**Pros**:
-
-1. seems to have very good API,
-1. it’s actually one of the cheapest solutions if we ignore the performance,
-1. automatically detects code changes in the dashboard,
-1. well written documentation,
-1. a feature of filtering issues by users,
-1. dedicated site with current status of the services,
-1. extended team management, possibility to create organizations.
-
-**Cons**:
-
-1. available only as predefined version (e.g. no option of running tests in 2.3.0 version),
-1. dead test coverage gem (only 2 commits 3 years ago),
-1. API available only when subscribed to the most expensive package,
-1. unknown warnings on Regexps (e.g. treating `/` like a division instead of the beginning of the regex when no space after it),
-1. not a predictable tool.
-
 [Comparison of Automated Code Review Tools: Codebeat, Codacy, Codeclimate and Scrutinizer](https://www.netguru.co/blog/comparison-automated-code-review-tools-codebeat-codacy-codeclimate-scrutinizer)
