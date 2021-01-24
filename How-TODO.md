@@ -1,3 +1,12 @@
+Scenario 1
+
+1. git clone this repo.
+2. Run mvn test
+3. Fix unit test error
+4. Commit your fix and push [pull requests](https://help.github.com/articles/about-pull-requests/)
+
+Scenario 2
+
 1. git clone this repo.
 2. Download the [CSS2.1 testsuite](http://test.csswg.org/suites/css21_dev/) from w3c.
 3. Download the [ Test suites for Web-platform specs ](https://github.com/w3c/web-platform-tests/)
