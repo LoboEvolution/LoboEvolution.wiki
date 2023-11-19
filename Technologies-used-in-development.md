@@ -2,10 +2,6 @@
 
 These are free and unbranded versions of the OpenJDK under the GPL license with Classpath Exception (secure for business use). These builds are only available in the first six months of a release.
 
-### Apache Ant
-
-Apache Ant is a software tool for automating software build processes, which originated from the Apache Tomcat project in early 2000.
-
 ### Apache Maven
 
 Maven is a build automation tool used primarily for Java projects. Maven can also be used to build and manage projects written in C#, Ruby, Scala, and other languages. The Maven project is hosted by the Apache Software Foundation, where it was formerly part of the Jakarta Project. 
